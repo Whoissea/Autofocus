@@ -1,0 +1,4 @@
+Always prioritize security and compliance in code suggestions.
+Use Go for backend services and React Native (with TypeScript) for the frontend.
+Always log interactions in the ComplianceLogs table for any advisor-client data exchange.
+Never store plaintext sensitive financial data.
